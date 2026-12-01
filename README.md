@@ -1,6 +1,4 @@
-# The Bookbinder website: setup guide
-
-Everything in this folder is the finished site. It is plain HTML and CSS, so there is nothing to install or pay for.
+The Bookbinder website Info
 
 Confirm these:
 The site only uses facts from the two presentations. Please get a yes on each of these first:
