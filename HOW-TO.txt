@@ -1,0 +1,6 @@
+1. Upload the folder "assets/gallery" into your repository's existing "assets" folder
+   (on GitHub: open assets > Add file > Upload files > drag the "gallery" folder in).
+   GitHub may need the upload split into 2-3 batches: do shop, cat and characters separately.
+2. Paste gallery-extra.css at the very bottom of styles.css.
+3. In index.html, paste the contents of gallery-snippet.html inside your gallery's
+   <div class="wrap">, after the intro paragraph. Delete the old example <ul class="gallery"> ... </ul> if it is still there.

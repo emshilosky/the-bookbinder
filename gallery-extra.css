@@ -1,0 +1,5 @@
+/* Gallery albums: show photos at their natural shape and style album headings */
+.gallery.natural img{aspect-ratio:auto;height:auto;object-fit:initial}
+.gallery.natural video{aspect-ratio:auto;max-height:28rem}
+#gallery h3{font:700 1.7rem/1.2 var(--serif);margin:3rem 0 .4rem;color:var(--poppy)}
+#gallery h3+p{margin-bottom:0}
