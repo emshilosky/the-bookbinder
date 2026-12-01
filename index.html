@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bookbinder: A Game of Puzzles &amp; Pages</title>
+<meta name="description" content="The Bookbinder is a first-person point-and-click puzzle game about restoring books, in development by Tabby Stripe Studios.">
+<meta property="og:title" content="The Bookbinder: A Game of Puzzles &amp; Pages">
+<meta property="og:description" content="A first-person point-and-click puzzle game about restoring books, in development by Tabby Stripe Studios.">
+<meta property="og:type" content="website">
+<!-- After you have your final web address, add: <meta property="og:image" content="https://YOUR-ADDRESS/assets/og-image.jpg"> and <meta property="og:url" content="https://YOUR-ADDRESS/"> -->
+<link rel="icon" href="assets/tabby-stripe.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#game">Skip to content</a>
+<header class="top">
+  <a href="#top" class="brand" aria-label="The Bookbinder, home"><img src="assets/bookbinder-logo.png" alt="The Bookbinder" width="140" height="64"></a>
+  <nav aria-label="Main">
+    <a href="#game">The game</a>
+    <a href="#world">The world</a>
+    <a href="#progress">In progress</a>
+    <a href="#team">Team</a>
+    <a href="#follow" id="nav-follow" hidden>Follow</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 class="sr">The Bookbinder: A Game of Puzzles &amp; Pages</h1>
+    <img src="assets/hero.jpg" alt="Title art for The Bookbinder: a tabby cat sitting on a stack of books among red poppies, beside the title and the line A Game of Puzzles and Pages." width="2000" height="1036">
+  </section>
+
+  <section class="intro slate">
+    <p class="lede">A first-person point-and-click game where you restore books, and solve the puzzles hidden in their stories.</p>
+    <p class="status">In development by Tabby Stripe Studios. No release date has been announced yet.</p>
+  </section>
+
+  <section id="game" class="parch">
+    <div class="wrap">
+      <h2>The game</h2>
+      <p>You are a bookbinder. Each book that comes into your workshop needs repair, and as you restore it you step into its story. The puzzles are tied to what happens in the narrative, so mending a page also means understanding the people in it.</p>
+      <p>The Bookbinder is set against the late nineteenth century and takes on the social and cultural issues of that era. It is built for players who like cozy games, puzzles, strong stories and historical fiction, and it aims to give the cozy cleanup genre a clearer, more meaningful story.</p>
+      <ul class="ovals">
+        <li><b>Gameplay as empathy</b><span>What you do with your hands helps you understand someone else’s life.</span></li>
+        <li><b>Diegetic</b><span>Everything you need is in the room itself, with no floating menus.</span></li>
+        <li><b>Tactile</b><span>Objects are picked up, turned and set in place.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="world" class="slate">
+    <div class="wrap split">
+      <img src="assets/cat-books.jpg" alt="Illustration of a tabby cat on a stack of books, framed in an oval and surrounded by red poppies." width="586" height="700" loading="lazy">
+      <div>
+        <h2>The world</h2>
+        <p>The setting is Gilded Age New England meets a magic library. The team is working toward historical accuracy in its props, rooms and characters.</p>
+        <p>Along with the books’ characters, you will meet the bookbinder and a cat. Flowers carry meaning in this world: the language of flowers ties into each character’s personality and into key moments of the plot.</p>
+        <p>Sound is part of the room too. Music takes its cue from what a household piano or gramophone of the period would have played, and a character called The Musician drives the music in the story. Voice acting is planned for the stories inside the books.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="progress" class="parch">
+    <div class="wrap">
+      <h2>What we are building</h2>
+      <p>Early systems that the team has been testing and prototyping:</p>
+      <ul class="plain">
+        <li><b>Picking things up.</b> Objects snap into place while keeping their rotation, and can be turned on the axis you are facing.</li>
+        <li><b>A cat with its own behavior.</b> No ready-made plugin fit, so the team is building a custom system, starting with behaviors and then adding animation and sound.</li>
+        <li><b>Localization.</b> Text is managed in a spreadsheet and imported into the game so it can be translated.</li>
+        <li><b>Saving your progress.</b></li>
+        <li><b>The look.</b> Environment and character art styles are being tested and developed.</li>
+      </ul>
+      <p class="note">The Bookbinder is made in Unreal Engine and is planned for Steam, with mouse and keyboard and controller support.</p>
+    </div>
+  </section>
+
+  <section id="team" class="slate">
+    <div class="wrap">
+      <h2>The team</h2>
+      <ul class="team">
+        <li><span class="mono" aria-hidden="true">AC</span><b>Aiden Crossfield</b><span>Programming and production</span></li>
+        <li><span class="mono" aria-hidden="true">EP</span><b>Elia Poncia</b><span>Programming</span></li>
+        <li><span class="mono" aria-hidden="true">AF</span><b>Abi Fischer</b><span>Design and programming</span></li>
+        <li><span class="mono" aria-hidden="true">AE</span><b>Annabelle Eugui</b><span>Narrative and music</span></li>
+        <li><span class="mono" aria-hidden="true">NS</span><b>Nithin Sathiya</b><span>Art</span></li>
+        <li><span class="mono" aria-hidden="true">LD</span><b>Lune DiFulco</b><span>Narrative</span></li>
+        <li><span class="mono" aria-hidden="true">CC</span><b>Cleric the Cat</b><span>Professional cat</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="studio" class="parch">
+    <div class="wrap split studio">
+      <img src="assets/tabby-stripe.png" alt="Tabby Stripe Studios logo: a black cat seen from behind, with a white stripe along its tail." width="293" height="350" loading="lazy">
+      <div>
+        <h2>Tabby Stripe Studios</h2>
+        <p>The Bookbinder is the first game from Tabby Stripe Studios, a student team of six people and one cat.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Remove the word "hidden" below, and on the Follow link in the menu, once the real links are filled in. -->
+  <section id="follow" class="slate" hidden>
+    <div class="wrap">
+      <h2>Follow development</h2>
+      <ul class="plain">
+        <li><a href="REPLACE-WITH-REAL-LINK">TikTok</a></li>
+        <li><a href="REPLACE-WITH-REAL-LINK">Instagram</a></li>
+        <li><a href="REPLACE-WITH-REAL-LINK">YouTube</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/tabby-stripe.png" alt="" width="40" height="48">
+  <p>&copy; 2026 Tabby Stripe Studios. The Bookbinder is in development and everything here may change.</p>
+</footer>
+</body>
+</html>
