@@ -413,3 +413,13 @@ footer p{
 .hero{
 	padding:0
 }
+
+@media (max-width:720px){
+	.top{
+		position:static
+	}
+}
+
+.status,a:where(.slate a,#follow a){
+	color:#dfc073
+}
