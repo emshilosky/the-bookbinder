@@ -423,3 +423,102 @@ footer p{
 .status,a:where(.slate a,#follow a){
 	color:#dfc073
 }
+
+/* Menu: one row when it fits, hamburger when it doesn't */
+.menu-btn{
+	display:none
+}
+
+.brand{
+	flex:none
+}
+
+.top.js:not(.compact){
+	flex-wrap:nowrap
+}
+
+.top.js:not(.compact) nav{
+	flex-wrap:nowrap;
+	white-space:nowrap
+}
+
+.top.compact .menu-btn{
+	display:block;
+	position:relative;
+	width:3rem;
+	height:3rem;
+	background:var(--paper);
+	border:2px solid var(--gold);
+	border-radius:.25rem;
+	cursor:pointer
+}
+
+.bars,.bars::before,.bars::after{
+	position:absolute;
+	height:2px;
+	background:var(--ink);
+	content:""
+}
+
+.bars{
+	left:.7rem;
+	right:.7rem;
+	top:50%
+}
+
+.bars::before{
+	left:0;
+	right:0;
+	top:-8px
+}
+
+.bars::after{
+	left:0;
+	right:0;
+	top:8px
+}
+
+.top.compact.open .bars{
+	background:transparent
+}
+
+.top.compact.open .bars::before{
+	top:0;
+	transform:rotate(45deg)
+}
+
+.top.compact.open .bars::after{
+	top:0;
+	transform:rotate(-45deg)
+}
+
+.top.compact nav{
+	display:none;
+	flex-basis:100%;
+	flex-direction:column;
+	gap:0;
+	max-height:70vh;
+	overflow-y:auto
+}
+
+.top.compact.open nav{
+	display:flex
+}
+
+.top.compact nav a{
+	font-size:1.2rem;
+	padding:.8rem 0;
+	border-bottom:1px solid var(--parch-d)
+}
+
+/* Open menu: single column, scrolls if the screen is short */
+.top.compact nav{
+	flex-wrap:nowrap;
+	max-height:calc(100vh - 6rem);
+	max-height:calc(100dvh - 6rem);
+	overscroll-behavior:contain
+}
+
+.top.compact nav a{
+	padding:.65rem 0
+}

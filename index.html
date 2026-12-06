@@ -19,7 +19,8 @@
         <a class="skip" href="#game">Skip to content</a>
         <header class="top">
           <a href="#top" class="brand" aria-label="The Bookbinder, home"><img src="assets/bookbinder-logo.png" alt="The Bookbinder" width="140" height="64"></a>
-          <nav aria-label="Main">
+          <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu"><span class="sr">Menu</span><span class="bars" aria-hidden="true"></span></button>
+          <nav aria-label="Main" id="site-menu">
             <a href="#game">The Game</a>
             <a href="#world">The World</a>
             <a href="#progress">In Progress</a>
@@ -309,5 +310,31 @@
           <img src="assets/tabby-stripe.png" alt="" width="40" height="48">
           <p>&copy; 2026 Tabby Stripe Studios. The Bookbinder is in development and everything here may change.</p>
         </footer>
+
+        <script>
+        (function(){
+          var top=document.querySelector('.top'),btn=top.querySelector('.menu-btn'),
+              nav=top.querySelector('nav'),brand=top.querySelector('.brand'),lastW=0;
+          top.classList.add('js');
+          function set(open){top.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);}
+          function fit(){
+            top.classList.remove('compact','open');
+            btn.setAttribute('aria-expanded','false');
+            var cs=getComputedStyle(top),
+                need=parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight)+brand.offsetWidth+(parseFloat(cs.columnGap)||0)+nav.scrollWidth+4;
+            top.classList.toggle('compact',need>top.clientWidth);
+            lastW=top.clientWidth;
+          }
+          btn.addEventListener('click',function(){set(!top.classList.contains('open'));});
+          nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+          document.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('open')){set(false);btn.focus();}});
+          window.addEventListener('resize',function(){if(top.clientWidth!==lastW)fit();});
+          if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+          fit();
+        })();
+        </script>
+
     </body>
 </html>
+
+
